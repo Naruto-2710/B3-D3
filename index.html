@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Magical Code Quest - Level 3</title>
+    <style>
+        body {
+            background-color: black;
+            color: gold;
+            font-family: Georgia, serif;
+            text-align: center;
+            padding: 50px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 8px;
+            border: none;
+            background-color: gold;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        pre {
+            background-color: #111;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: left;
+            border-radius: 10px;
+            display: none;
+            overflow-x: auto;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🧙 Magical Code Quest</h1>
+<hr>
+
+<h2>Level 3: The Rescue Mission</h2>
+
+<p>Crack the puzzle to reveal the HTML code.</p>
+
+<button onclick="showCode()">🔓 Solve Puzzle</button>
+
+<pre id="codeBlock"></pre>
+
+<script>
+function showCode() {
+
+    const htmlCode = `
+<!DOCTYPE html>
+<html lang="en">
+<
+    <meta charset="UTF-8">
+    <title>Magical Decryption Engine</title>
+</head>
+<body style="background:black; color:lime; font-family:monospace; text-align:center; padding-top:50px;">
+
+✨ Magical Decryption Complete ✨</h2>
+<p>Congratulations! You solved the puzzle.</p>
+<p>📍 Location: Below the first floor, near one of the four pillars.<>
+
+</body>
+>
+`;
+
+    const codeBlock = document.getElementById("codeBlock");
+    codeBlock.textContent = htmlCode;   // shows as plain text
+    codeBlock.style.display = "block";
+}
+</script>
+
+</body>
+</html>
